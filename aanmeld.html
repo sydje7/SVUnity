@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="login.css">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <title>Login Page</title>
+</head>
+<body>
+    <nav>
+        <a href="">
+            <img src="" alt=""></a>
+            <div class="nav-links" id="navLinks">
+               <ul>
+                    <li><a href="index.html">HOME</a></li>
+                    <li><a href="events.html">EVENTS</a></li>
+                    <li><a href="login.html">LOGIN</a></li>
+
+            </div>
+            <i class="fa-solid fa-bars" onclick="showMenu()"></i></i>
+    </nav>
+    <form action="aanmeld.php" method="POST">
+        <div class="box">
+            <div class="container">
+                <div class="top-header">
+                    <a href="aanmeld.html"></a>
+                    <header>Meld je nu aan</header>
+                </div>
+                <div class="input-field">
+                    <input type="text" class="input" name="Voornaam" placeholder="Voornaam" required>
+                    <i class="bx bx-user"></i>
+                </div>
+                <div class="input-field">
+                    <input type="text" class="input" name="Achternaam" placeholder="Achternaam" required>
+                    <i class="bx bx-user"></i>
+                </div>
+                <div class="input-field">
+                    <input type="email" class="input" name="Email" placeholder="Email" required>
+                    <i class="bx bx-user"></i>
+                </div>
+                <div class="input-field">
+                    <input type="password" class="input" name="Wachtwoord" placeholder="Wachtwoord" required>
+                    <i class="bx bx-lock-alt"></i>
+                </div>
+                <div class="input-field">
+                    <input type="password" class="input" name="Bevestig" placeholder="Bevestig Wachtwoord" required>
+                    <i class="bx bx-lock-alt"></i>
+                </div>
+                <div class="input-field">
+                    <input type="submit" class="submit" value="Aanmelden">
+                </div>
+            </div>
+        </div>
+    </form>
+
+ 
+   
+        
+    
+</body>
+</html>

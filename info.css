@@ -1,0 +1,85 @@
+*{ margin: 0;
+    padding: 0;
+    font-family: "Merriweather", system-ui;
+    font-weight: 400;
+    font-style: normal;
+
+}
+
+body{
+    background-color: #0d223e;
+}
+
+.event-container {
+    display: flex;
+    max-width: 1200px;
+    margin: 50px auto; 
+    padding: 20px;
+    gap: 40px;
+    min-height: 80vh; 
+    align-items: center; 
+    justify-content: center; 
+    background-color :rgba(248, 242, 242, 0.5);
+    border-radius: 3rem;
+
+    
+}
+
+.event-image {
+    flex: 1;
+}
+
+.event-container p {
+    font-size: 1.2rem;
+    line-height: 1.5;
+    margin-bottom: 20px;
+}
+.event-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 8px;;
+    
+}
+
+.event-content {
+    flex: 1;
+    padding: 20px;
+}
+
+/* Responsive design voor mobiele apparaten */
+@media (max-width: 768px) {
+    .event-container {
+        flex-direction: column;
+    }
+}
+
+
+.modal {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.7);
+    z-index: 1000;
+}
+
+.modal-content {
+    background-color: white;
+    margin: 5% auto;
+    padding: 20px;
+    width: 90%;
+    max-width: 1200px;
+    position: relative;
+    border-radius: 8px;
+}
+
+.close-button {
+    position: absolute;
+    right: 20px;
+    top: 10px;
+    font-size: 30px;
+    cursor: pointer;
+}

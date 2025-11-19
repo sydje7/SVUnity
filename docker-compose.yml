@@ -1,0 +1,34 @@
+services:
+
+  php:
+    image: wodby/php:latest
+    volumes:
+      - ./:/var/www/html
+
+  nginx:
+    image: nginx:latest
+    ports:
+      - "80:80"
+    volumes:
+      - ./:/var/www/html
+      - ./docker:/etc/nginx/conf.d
+    depends_on:
+      - php
+  mariadb:
+    image: mariadb:latest
+    environment:
+      MYSQL_DATABASE: '${DB_NAME}'
+      MYSQL_USER: '${DB_USERNAME}'
+      MYSQL_PASSWORD: '${DB_PASSWORD}'
+      MYSQL_ROOT_PASSWORD: '${DB_ROOT_PASSWORD}'
+
+  phpmyadmin:
+    image: phpmyadmin:latest
+    ports:
+      - "8805:80"
+    environment:
+      PMA_HOST: '${DB_HOST}'
+      PMA_USER: '${DB_USERNAME}'
+      PMA_PASSWORD: '${DB_PASSWORD}'
+    depends_on:
+      - mariadb
